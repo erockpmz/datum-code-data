@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "my-jurisdiction",
+  "name": "My jurisdiction: adopted codes and zoning",
+  "version": "1.0.0",
+  "publisher": "Your office",
+  "license": "Internal",
+  "updated": "2026-12-19",
+  "description": "Template. Copy, fill in from your building department's adoption ordinance, and import it in Codes > Import data.",
+  "adoptions": [
+    { "jurisdiction": "US-XX", "code": "IRC", "edition": 2021, "effective": "2023-01-01", "source": "https://example.gov/adoption-ordinance" },
+    { "jurisdiction": "US-XX", "code": "IBC", "edition": 2021, "effective": "2023-01-01" },
+    { "jurisdiction": "US-XX-Example", "code": "IECC", "edition": 2021, "amendmentsUrl": "https://example.gov/energy-amendments" }
+  ],
+  "zoning": [
+    { "jurisdiction": "US-XX-Example", "district": "R-1", "setbacks": { "front": 25, "side": 5, "rear": 20 }, "maxHeight": 35, "maxLotCoverage": 0.4, "unit": "ft", "source": "https://library.municode.com/" }
+  ],
+  "links": [
+    { "jurisdiction": "US-XX-Example", "title": "Example city building department", "url": "https://example.gov/building", "kind": "building" }
+  ]
+}

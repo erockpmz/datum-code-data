@@ -1,0 +1,3 @@
+jurisdiction,district,name,front,side,rear,street_side,max_height,max_lot_coverage,max_far,min_lot_area,unit,source,notes
+US-XX-Example,R-1,Single-family residential (EXAMPLE ONLY),25,5,20,15,35,40%,0.5,6000,ft,https://library.municode.com/,Example values for testing. Replace with your ordinance.
+US-XX-Example,R-2,Two-family residential (EXAMPLE ONLY),20,5,15,10,35,50%,0.75,5000,ft,https://library.municode.com/,Example values for testing.

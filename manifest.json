@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29",
+  "packs": [
+    {
+      "id": "us-model-codes",
+      "name": "US model codes",
+      "version": "2026.12.19",
+      "description": "Catalog of US model codes and standards with links to free read-only access, plus key dimensional requirements used by the plan checker. Always confirm against the edition and local amendments your jurisdiction has adopted.",
+      "url": "https://raw.githubusercontent.com/erockpmz/datum-code-data/main/packs/us-model-codes.json",
+      "sha256": "20bb1ab81b6a8e6cfa0f4b4eb3d04178157b6a00c70af06dc446a16110343d89"
+    },
+    {
+      "id": "us-resources",
+      "name": "US code and zoning resources",
+      "version": "2026.12.19",
+      "description": "Where to find the codes and zoning ordinances in force for a US jurisdiction.",
+      "url": "https://raw.githubusercontent.com/erockpmz/datum-code-data/main/packs/us-resources.json",
+      "sha256": "0bcab6f91111fa99be39d2097994b05c12b621d8069553399bfca28e509fa0ad"
+    }
+  ]
+}

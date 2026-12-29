@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "us-resources",
+  "name": "US code and zoning resources",
+  "version": "2026.12.19",
+  "publisher": "Datum contributors",
+  "license": "CC0-1.0",
+  "updated": "2026-12-19",
+  "description": "Where to find the codes and zoning ordinances in force for a US jurisdiction.",
+  "links": [
+    {
+      "jurisdiction": "US",
+      "title": "ICC code adoptions map (which I-Code editions each state uses)",
+      "url": "https://www.iccsafe.org/adoptions-map/",
+      "kind": "building"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "ICC Digital Codes (free read-only access to I-Codes)",
+      "url": "https://codes.iccsafe.org/",
+      "kind": "building"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "American Wood Council code adoption map",
+      "url": "https://awc.org/code-adoption-map/",
+      "kind": "building"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "DOE Building Energy Codes Program: state portal",
+      "url": "https://www.energycodes.gov/state-portal",
+      "kind": "energy"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "FEMA Building Code Adoption Tracking (BCAT)",
+      "url": "https://www.fema.gov/emergency-managers/risk-management/building-science/bcat",
+      "kind": "building"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "2010 ADA Standards for Accessible Design",
+      "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+      "kind": "accessibility"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "NFPA free access to codes and standards",
+      "url": "https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards",
+      "kind": "fire"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "Municode Library (municipal codes and zoning ordinances)",
+      "url": "https://library.municode.com/",
+      "kind": "zoning"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "American Legal Publishing code library",
+      "url": "https://codelibrary.amlegal.com/",
+      "kind": "zoning"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "eCode360 (General Code) municipal codes",
+      "url": "https://www.ecode360.com/",
+      "kind": "zoning"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "National Zoning Atlas",
+      "url": "https://www.zoningatlas.org/",
+      "kind": "zoning"
+    },
+    {
+      "jurisdiction": "US",
+      "title": "UpCodes (searchable codes with local amendments)",
+      "url": "https://up.codes/",
+      "kind": "building"
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "id": "us-model-codes",
+  "name": "US model codes",
+  "version": "2026.12.19",
+  "publisher": "Datum contributors",
+  "license": "CC0-1.0 (references and paraphrased numeric requirements only; code text belongs to its publishers)",
+  "updated": "2026-12-19",
+  "description": "Catalog of US model codes and standards with links to free read-only access, plus key dimensional requirements used by the plan checker. Always confirm against the edition and local amendments your jurisdiction has adopted.",
+  "codes": [
+    {
+      "id": "IBC",
+      "title": "International Building Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Commercial and multi-family buildings (other than those under the IRC)",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IRC",
+      "title": "International Residential Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "One- and two-family dwellings and townhouses up to three stories",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IECC",
+      "title": "International Energy Conservation Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Energy efficiency, residential and commercial",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IEBC",
+      "title": "International Existing Building Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Alteration, repair, addition and change of occupancy of existing buildings",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IFC",
+      "title": "International Fire Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Fire prevention and life safety in buildings and premises",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IPC",
+      "title": "International Plumbing Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Plumbing systems",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IMC",
+      "title": "International Mechanical Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Mechanical systems",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IFGC",
+      "title": "International Fuel Gas Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Fuel gas systems and appliances",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IPMC",
+      "title": "International Property Maintenance Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Maintenance of existing structures",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IZC",
+      "title": "International Zoning Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Model zoning ordinance (used where adopted)",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "ISPSC",
+      "title": "International Swimming Pool and Spa Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2024,
+        2021,
+        2018,
+        2015
+      ],
+      "scope": "Pools and spas",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "IgCC",
+      "title": "International Green Construction Code",
+      "publisher": "International Code Council",
+      "editions": [
+        2021,
+        2018
+      ],
+      "scope": "High-performance and green buildings",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "A117.1",
+      "title": "ICC A117.1 Accessible and Usable Buildings and Facilities",
+      "publisher": "International Code Council",
+      "editions": [
+        2017,
+        2009
+      ],
+      "scope": "Technical accessibility criteria referenced by the IBC",
+      "url": "https://codes.iccsafe.org/",
+      "access": "free-view"
+    },
+    {
+      "id": "ADA2010",
+      "title": "2010 ADA Standards for Accessible Design",
+      "publisher": "U.S. Department of Justice",
+      "editions": [
+        2010
+      ],
+      "scope": "Federal accessibility requirements for public accommodations and commercial facilities",
+      "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+      "access": "public-domain"
+    },
+    {
+      "id": "NFPA101",
+      "title": "NFPA 101 Life Safety Code",
+      "publisher": "National Fire Protection Association",
+      "editions": [
+        2024,
+        2021,
+        2018
+      ],
+      "scope": "Life safety from fire",
+      "url": "https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards",
+      "access": "free-registration"
+    },
+    {
+      "id": "NFPA70",
+      "title": "NFPA 70 National Electrical Code",
+      "publisher": "National Fire Protection Association",
+      "editions": [
+        2023,
+        2020,
+        2017
+      ],
+      "scope": "Electrical installations",
+      "url": "https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards",
+      "access": "free-registration"
+    },
+    {
+      "id": "ASHRAE90.1",
+      "title": "ANSI/ASHRAE/IES Standard 90.1",
+      "publisher": "ASHRAE",
+      "editions": [
+        2022,
+        2019,
+        2016
+      ],
+      "scope": "Energy standard for buildings except low-rise residential",
+      "url": "https://www.ashrae.org/",
+      "access": "free-view"
+    }
+  ],
+  "rules": [
+    {
+      "id": "irc2018-r311.2",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R311.2",
+      "title": "Egress door size",
+      "summary": "At least one egress door, side-hinged, with a clear width of at least 32 in. (door open 90 degrees, face of door to stop) and a clear height of at least 78 in.",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r311.6",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R311.6",
+      "title": "Hallway width",
+      "summary": "Hallways at least 3 ft wide.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r311.7.1",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R311.7.1",
+      "title": "Stairway width",
+      "summary": "Stairways at least 36 in. wide above the handrail height.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r311.7.5",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R311.7.5.1 / R311.7.5.2",
+      "title": "Stair risers and treads",
+      "summary": "Riser height at most 7 3/4 in.; tread depth at least 10 in.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r311.7.2",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R311.7.2",
+      "title": "Stair headroom",
+      "summary": "Headroom at least 6 ft 8 in., measured vertically from the sloped line of the tread nosings.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r304.1",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R304.1 / R304.2",
+      "title": "Habitable room size",
+      "summary": "Habitable rooms at least 70 sq ft and at least 7 ft in any horizontal dimension (kitchens excepted).",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r305.1",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R305.1",
+      "title": "Ceiling height",
+      "summary": "Habitable spaces, hallways and portions of basements with habitable space need a ceiling height of at least 7 ft (exceptions apply).",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2018-r310",
+      "code": "IRC",
+      "edition": 2018,
+      "section": "R310",
+      "title": "Emergency escape and rescue openings",
+      "summary": "Sleeping rooms and habitable basements need an emergency escape opening: net clear opening of at least 5.7 sq ft (5.0 sq ft at grade floor), at least 24 in. high and 20 in. wide, sill no higher than 44 in. above the floor.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r311.2",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R311.2",
+      "title": "Egress door size",
+      "summary": "At least one egress door, side-hinged, with a clear width of at least 32 in. (door open 90 degrees, face of door to stop) and a clear height of at least 78 in.",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r311.6",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R311.6",
+      "title": "Hallway width",
+      "summary": "Hallways at least 3 ft wide.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r311.7.1",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R311.7.1",
+      "title": "Stairway width",
+      "summary": "Stairways at least 36 in. wide above the handrail height.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r311.7.5",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R311.7.5.1 / R311.7.5.2",
+      "title": "Stair risers and treads",
+      "summary": "Riser height at most 7 3/4 in.; tread depth at least 10 in.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r311.7.2",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R311.7.2",
+      "title": "Stair headroom",
+      "summary": "Headroom at least 6 ft 8 in., measured vertically from the sloped line of the tread nosings.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r304.1",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R304.1 / R304.2",
+      "title": "Habitable room size",
+      "summary": "Habitable rooms at least 70 sq ft and at least 7 ft in any horizontal dimension (kitchens excepted).",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r305.1",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R305.1",
+      "title": "Ceiling height",
+      "summary": "Habitable spaces, hallways and portions of basements with habitable space need a ceiling height of at least 7 ft (exceptions apply).",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "irc2021-r310",
+      "code": "IRC",
+      "edition": 2021,
+      "section": "R310",
+      "title": "Emergency escape and rescue openings",
+      "summary": "Sleeping rooms and habitable basements need an emergency escape opening: net clear opening of at least 5.7 sq ft (5.0 sq ft at grade floor), at least 24 in. high and 20 in. wide, sill no higher than 44 in. above the floor.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "residential"
+      ]
+    },
+    {
+      "id": "ibc2018-1010.1.1",
+      "code": "IBC",
+      "edition": 2018,
+      "section": "1010.1.1",
+      "title": "Egress door clear width",
+      "summary": "Means of egress doors provide a clear width of at least 32 in. (exceptions apply).",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "commercial"
+      ]
+    },
+    {
+      "id": "ibc2021-1010.1.1",
+      "code": "IBC",
+      "edition": 2021,
+      "section": "1010.1.1",
+      "title": "Egress door clear width",
+      "summary": "Means of egress doors provide a clear width of at least 32 in. (exceptions apply).",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "commercial"
+      ]
+    },
+    {
+      "id": "ibc2024-1010.1.1",
+      "code": "IBC",
+      "edition": 2024,
+      "section": "1010.1.1",
+      "title": "Egress door clear width",
+      "summary": "Means of egress doors provide a clear width of at least 32 in. (exceptions apply).",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "commercial"
+      ]
+    },
+    {
+      "id": "ada2010-404.2.3",
+      "code": "ADA2010",
+      "edition": 2010,
+      "section": "404.2.3",
+      "title": "Accessible door clear width",
+      "summary": "Door openings on an accessible route give a clear width of at least 32 in. with the door open 90 degrees.",
+      "check": {
+        "type": "min-door-width",
+        "value": 32,
+        "unit": "in",
+        "clearDeduction": 2
+      },
+      "appliesTo": [
+        "accessible"
+      ]
+    },
+    {
+      "id": "ada2010-403.5.1",
+      "code": "ADA2010",
+      "edition": 2010,
+      "section": "403.5.1",
+      "title": "Accessible route clear width",
+      "summary": "Walking surfaces on an accessible route at least 36 in. wide (32 in. for short lengths).",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "accessible"
+      ]
+    },
+    {
+      "id": "ada2010-304.3.1",
+      "code": "ADA2010",
+      "edition": 2010,
+      "section": "304.3.1",
+      "title": "Wheelchair turning space",
+      "summary": "A circular turning space at least 60 in. in diameter, or a T-shaped space.",
+      "check": {
+        "type": "info"
+      },
+      "appliesTo": [
+        "accessible"
+      ]
+    }
+  ]
+}
